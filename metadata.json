@@ -1,0 +1,6 @@
+{
+  "name": "KARIM LALA — 3D Digital Experience",
+  "description": "An ultra-premium cinematic 3D digital identity and official channel experience for KARIM LALA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
